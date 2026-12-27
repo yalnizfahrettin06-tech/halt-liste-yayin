@@ -1,5 +1,5 @@
 # @halt-liste: 1
-# @version: 202612271341
+# @version: 202612271355
 # Halt engel listesi. Hazır liste atfı: StevenBlack/hosts (MIT) ve eklenti
 # kaynakları (MIT, CC BY 4.0), ShadowWhisperer/BlockLists ve
 # blocklistproject/Lists (Unlicense) — ayrıntı: tools/liste_secme.py;
@@ -632,7 +632,6 @@ russianx.cc
 freezone.to
 flexiblexxx.me
 incestxxx.co
-live.com
 fuckhdplace.net
 teenvid.xxx
 naughtyhub.tv
