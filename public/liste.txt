@@ -1,5 +1,5 @@
 # @halt-liste: 1
-# @version: 202610241707
+# @version: 202612271341
 # Halt engel listesi. Hazır liste atfı: StevenBlack/hosts (MIT) ve eklenti
 # kaynakları (MIT, CC BY 4.0), ShadowWhisperer/BlockLists ve
 # blocklistproject/Lists (Unlicense) — ayrıntı: tools/liste_secme.py;
@@ -1205,6 +1205,7 @@ dns.bebasid.com
 dns.digitalsize.net
 sec-tunnel.com
 # @category: gambling
+bet.br
 nesine.com
 bilyoner.com
 misli.com
